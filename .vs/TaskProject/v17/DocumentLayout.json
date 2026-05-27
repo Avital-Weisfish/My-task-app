@@ -1,0 +1,258 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\USER\\Desktop\\TaskProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FECCA87B-C06B-43B7-808C-3EB1D5DC61CA}|TaskProject\\TaskProject.csproj|c:\\users\\user\\desktop\\taskproject\\taskproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FECCA87B-C06B-43B7-808C-3EB1D5DC61CA}|TaskProject\\TaskProject.csproj|solutionrelative:taskproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FECCA87B-C06B-43B7-808C-3EB1D5DC61CA}|TaskProject\\TaskProject.csproj|c:\\users\\user\\desktop\\taskproject\\taskproject\\controllers\\taskcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FECCA87B-C06B-43B7-808C-3EB1D5DC61CA}|TaskProject\\TaskProject.csproj|solutionrelative:taskproject\\controllers\\taskcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52F065B8-42DE-47BB-AF66-C75841005788}|Services\\Services.csproj|c:\\users\\user\\desktop\\taskproject\\services\\taskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52F065B8-42DE-47BB-AF66-C75841005788}|Services\\Services.csproj|solutionrelative:services\\taskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52F065B8-42DE-47BB-AF66-C75841005788}|Services\\Services.csproj|c:\\users\\user\\desktop\\taskproject\\services\\itaskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52F065B8-42DE-47BB-AF66-C75841005788}|Services\\Services.csproj|solutionrelative:services\\itaskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52F065B8-42DE-47BB-AF66-C75841005788}|Services\\Services.csproj|c:\\users\\user\\desktop\\taskproject\\services\\dataseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52F065B8-42DE-47BB-AF66-C75841005788}|Services\\Services.csproj|solutionrelative:services\\dataseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52F065B8-42DE-47BB-AF66-C75841005788}|Services\\Services.csproj|c:\\users\\user\\desktop\\taskproject\\services\\dtos\\taskresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52F065B8-42DE-47BB-AF66-C75841005788}|Services\\Services.csproj|solutionrelative:services\\dtos\\taskresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52F065B8-42DE-47BB-AF66-C75841005788}|Services\\Services.csproj|c:\\users\\user\\desktop\\taskproject\\services\\dtos\\taskdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52F065B8-42DE-47BB-AF66-C75841005788}|Services\\Services.csproj|solutionrelative:services\\dtos\\taskdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BDF3353B-7440-43CA-A031-EA685D66975E}|Repositories\\Repositories.csproj|c:\\users\\user\\desktop\\taskproject\\repositories\\repository\\taskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BDF3353B-7440-43CA-A031-EA685D66975E}|Repositories\\Repositories.csproj|solutionrelative:repositories\\repository\\taskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52F065B8-42DE-47BB-AF66-C75841005788}|Services\\Services.csproj|c:\\users\\user\\desktop\\taskproject\\services\\mappings\\taskmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52F065B8-42DE-47BB-AF66-C75841005788}|Services\\Services.csproj|solutionrelative:services\\mappings\\taskmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BDF3353B-7440-43CA-A031-EA685D66975E}|Repositories\\Repositories.csproj|c:\\users\\user\\desktop\\taskproject\\repositories\\entity\\taskentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BDF3353B-7440-43CA-A031-EA685D66975E}|Repositories\\Repositories.csproj|solutionrelative:repositories\\entity\\taskentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BDF3353B-7440-43CA-A031-EA685D66975E}|Repositories\\Repositories.csproj|c:\\users\\user\\desktop\\taskproject\\repositories\\repository\\itaskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BDF3353B-7440-43CA-A031-EA685D66975E}|Repositories\\Repositories.csproj|solutionrelative:repositories\\repository\\itaskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BDF3353B-7440-43CA-A031-EA685D66975E}|Repositories\\Repositories.csproj|c:\\users\\user\\desktop\\taskproject\\repositories\\entity\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BDF3353B-7440-43CA-A031-EA685D66975E}|Repositories\\Repositories.csproj|solutionrelative:repositories\\entity\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FECCA87B-C06B-43B7-808C-3EB1D5DC61CA}|TaskProject\\TaskProject.csproj|c:\\users\\user\\desktop\\taskproject\\taskproject\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FECCA87B-C06B-43B7-808C-3EB1D5DC61CA}|TaskProject\\TaskProject.csproj|solutionrelative:taskproject\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BDF3353B-7440-43CA-A031-EA685D66975E}|Repositories\\Repositories.csproj|c:\\users\\user\\desktop\\taskproject\\repositories\\migrations\\20260527141331_initialsetup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BDF3353B-7440-43CA-A031-EA685D66975E}|Repositories\\Repositories.csproj|solutionrelative:repositories\\migrations\\20260527141331_initialsetup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TaskService.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\TaskProject\\Services\\TaskService.cs",
+              "RelativeDocumentMoniker": "Services\\TaskService.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\TaskProject\\Services\\TaskService.cs",
+              "RelativeToolTip": "Services\\TaskService.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwAUAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T23:41:14.235Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TaskDto.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\TaskProject\\Services\\DTOs\\TaskDto.cs",
+              "RelativeDocumentMoniker": "Services\\DTOs\\TaskDto.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\TaskProject\\Services\\DTOs\\TaskDto.cs",
+              "RelativeToolTip": "Services\\DTOs\\TaskDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T00:39:27.406Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\TaskProject\\TaskProject\\Program.cs",
+              "RelativeDocumentMoniker": "TaskProject\\Program.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\TaskProject\\TaskProject\\Program.cs",
+              "RelativeToolTip": "TaskProject\\Program.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T00:51:57.212Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TaskMapper.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\TaskProject\\Services\\Mappings\\TaskMapper.cs",
+              "RelativeDocumentMoniker": "Services\\Mappings\\TaskMapper.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\TaskProject\\Services\\Mappings\\TaskMapper.cs",
+              "RelativeToolTip": "Services\\Mappings\\TaskMapper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T00:34:31.36Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TaskController.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\TaskProject\\TaskProject\\Controllers\\TaskController.cs",
+              "RelativeDocumentMoniker": "TaskProject\\Controllers\\TaskController.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\TaskProject\\TaskProject\\Controllers\\TaskController.cs",
+              "RelativeToolTip": "TaskProject\\Controllers\\TaskController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAwCMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T13:52:10.278Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ITaskService.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\TaskProject\\Services\\ITaskService.cs",
+              "RelativeDocumentMoniker": "Services\\ITaskService.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\TaskProject\\Services\\ITaskService.cs",
+              "RelativeToolTip": "Services\\ITaskService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T00:44:14.901Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TaskResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\TaskProject\\Services\\DTOs\\TaskResponseDto.cs",
+              "RelativeDocumentMoniker": "Services\\DTOs\\TaskResponseDto.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\TaskProject\\Services\\DTOs\\TaskResponseDto.cs",
+              "RelativeToolTip": "Services\\DTOs\\TaskResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T14:53:01.674Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DataSeeder.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\TaskProject\\Services\\DataSeeder.cs",
+              "RelativeDocumentMoniker": "Services\\DataSeeder.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\TaskProject\\Services\\DataSeeder.cs",
+              "RelativeToolTip": "Services\\DataSeeder.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAD4vyQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T14:21:14.765Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TaskEntity.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\TaskProject\\Repositories\\Entity\\TaskEntity.cs",
+              "RelativeDocumentMoniker": "Repositories\\Entity\\TaskEntity.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\TaskProject\\Repositories\\Entity\\TaskEntity.cs",
+              "RelativeToolTip": "Repositories\\Entity\\TaskEntity.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAAA8AAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T01:04:40.848Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TaskRepository.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\TaskProject\\Repositories\\Repository\\TaskRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Repository\\TaskRepository.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\TaskProject\\Repositories\\Repository\\TaskRepository.cs",
+              "RelativeToolTip": "Repositories\\Repository\\TaskRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T00:52:34.146Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\TaskProject\\Repositories\\Entity\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Repositories\\Entity\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\TaskProject\\Repositories\\Entity\\AppDbContext.cs",
+              "RelativeToolTip": "Repositories\\Entity\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T13:51:38.216Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ITaskRepository.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\TaskProject\\Repositories\\Repository\\ITaskRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Repository\\ITaskRepository.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\TaskProject\\Repositories\\Repository\\ITaskRepository.cs",
+              "RelativeToolTip": "Repositories\\Repository\\ITaskRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T13:51:41.095Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "20260527141331_InitialSetup.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\TaskProject\\Repositories\\Migrations\\20260527141331_InitialSetup.cs",
+              "RelativeDocumentMoniker": "Repositories\\Migrations\\20260527141331_InitialSetup.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\TaskProject\\Repositories\\Migrations\\20260527141331_InitialSetup.cs",
+              "RelativeToolTip": "Repositories\\Migrations\\20260527141331_InitialSetup.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAzwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T14:13:32.046Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\TaskProject\\TaskProject\\appsettings.json",
+              "RelativeDocumentMoniker": "TaskProject\\appsettings.json",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\TaskProject\\TaskProject\\appsettings.json",
+              "RelativeToolTip": "TaskProject\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-27T13:53:52.504Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+[
+  {
+    "ContainingType": "TaskProject.Controllers.TaskController",
+    "Method": "GetOpenTasks",
+    "RelativePath": "api/Task",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]
